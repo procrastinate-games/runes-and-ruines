@@ -1,6 +1,8 @@
 # Runes & Ruins · Руны и руины
 
-[**Play in your browser**](https://pg-runes-and-ruines.register-c02.workers.dev/) · [Source](https://github.com/procrastinate-games/runes-and-ruines) · [Publishing status](https://github.com/procrastinate-games/runes-and-ruines/actions)
+[**Play in your browser**](https://runes-and-ruines.procrastinate.games/) · [Source](https://github.com/procrastinate-games/runes-and-ruines) · [Publishing status](https://github.com/procrastinate-games/runes-and-ruines/actions)
+
+Progress and settings start fresh at the new address. The previous address, https://pg-runes-and-ruines.register-c02.workers.dev/, still serves the same release and keeps the saves and settings made there. Save keys and formats and the Worker name are unchanged.
 
 An original Russian-language first-person, turn-based dungeon RPG. You are **Жорж Феанор Тихо**, an elven explorer with a rune compass and little patience for ruins that forget their own names. Explore Asterna, restore its seal, and defeat the Nameless Regent.
 
@@ -104,7 +106,7 @@ npm run build
 npx --yes github:procrastinate-games/game-publisher#v1
 ```
 
-Push `main`. The unchanged `.github/workflows/publish.yml` calls the organization's shared publisher, which installs, tests, builds, smoke-tests, deploys, verifies the live game, and refreshes the portal. The public URL is https://pg-runes-and-ruines.register-c02.workers.dev/ . No per-game Cloudflare tokens or second deployment workflow are needed.
+Push `main`. The unchanged `.github/workflows/publish.yml` calls the organization's shared publisher, which installs, tests, builds, smoke-tests, deploys, verifies the live game, and refreshes the portal. The public URL is https://runes-and-ruines.procrastinate.games/ . No per-game Cloudflare tokens or second deployment workflow are needed.
 
 Vite uses `base: './'`. `dist/` is a standalone static build and supports a subpath such as `/runes-and-ruines/` if hosted on GitHub Pages; serve the complete contents of `dist/` at that path. The configured release channel is the organization publisher.
 
