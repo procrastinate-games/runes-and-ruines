@@ -58,7 +58,7 @@ The world moves only after a valid action. Invalid attacks and blocked movement 
 - Ordered-rune puzzles and a rotating bridge with a visible clue and shortcut. No consumable critical quest keys.
 - Bessa's shop sells consumables and permanent upgrades; an optional note-based negotiation grants a deterministic discount.
 - **Антарион Музраэль**, **Хранитель Забытых Истин**, is a friendly library scholar. His optional quest accepts one rune even if found before meeting him, unlocks one secret route, and rewards once. It is not required for the ending.
-- Short introductory, NPC and ending dialogue; original Georges portrait, original procedural creature art, stone textures, lighting, spell particles, weapon animation and synthesized WebAudio effects/drone.
+- Short introductory, NPC and ending dialogue; original Georges portrait, original procedural creature art, stone textures, lighting, spell particles, weapon animation and synthesized WebAudio effects.
 - Start, pause/settings/help, journal, map, equipment, defeat/checkpoint retry and one victory screen with statistics.
 
 Independent human testing is still needed to assess the intended 30–60 minute first-play pacing and subjective difficulty. Automated routes use earned resources on normal difficulty, without healing/gear cheats.

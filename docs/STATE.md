@@ -18,3 +18,7 @@ The user requested a full Russian copy pass while keeping the opening dialogue e
 ## 1.1.0 · 2026-12-19
 
 The current entry is https://runes-and-ruines.procrastinate.games/. English is the default even on Russian devices. The globe switches languages without restarting. See milestones/02-localization.md, tech.md and QA.md. The original delivery notes above describe earlier releases.
+
+## Audio · 1.1.1
+
+2026-12-19. Entering or resuming a game no longer starts a background drone. Only short action effects play. Volume, mute and saves are unchanged.

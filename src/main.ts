@@ -21,7 +21,7 @@ try{view=new DungeonView(document.querySelector('#scene')!);}
 catch{showFatal();mountLanguage(app,showFatal);throw new Error('WebGL initialization failed');}
 const ui=new UI(document.querySelector('#ui')!,settings,command);ui.hasSave=!!(load()??load(true));
 mountLanguage(app,()=>ui.relocalize(),()=>!ui.panel && state.mode==='playing');
-function applySettings(){sound.enabled=settings.sound;sound.volume=settings.volume;sound.update();view.setQuality(settings.low);view.setFast(settings.fast);}
+function applySettings(){sound.enabled=settings.sound;sound.volume=settings.volume;view.setQuality(settings.low);view.setFast(settings.fast);}
 function refresh(snap=false){view.sync(state,snap);view.setOverlay(ui.panel==='start');ui.render(state);}
 function beginNew(){ui.saveMessage=undefined;state=createGame(ui.difficulty);ui.panel='intro';sessionStarted=false;ui.sessionActive=false;refresh(true);}
 function command(a:UICommand){

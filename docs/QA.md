@@ -46,3 +46,7 @@ A focused 640×360 check caught an overlong Archive objective after the Antarion
 - 46 Vitest checks and nine Chromium scenarios. English first on a Russian browser, keyboard and touch, in-place language change, reload, restart, invalid preference and denied storage. Fixed keyboard focus after closing the globe, cancellation of a restart from the ending, and the radius of a pending rift during the Regent’s phase change.
 - English campaign replay reached victory in 266 turns with three secrets and the optional quest. Checked both languages at desktop, 844×390 and 640×360. No horizontal panel overflow. Portrait retains rotation guidance. Emulation only, no physical device or independent human translation review.
 - TypeScript and Vite production build, nested path smoke check and publisher v8 validation passed. The bundled Three.js application exceeds the Vite size advisory (about 184 kB gzipped).
+
+## 1.1.1 · 2026-12-19
+
+46 unit tests and 10 browser tests passed. Chromium on the production build verified silent dungeon entry, finite footsteps, melee and spell effects, and mute/unmute. Both manifests passed publisher validation.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 — 2026-12-19
+
+- Removed the continuous background hum. Footsteps, combat and spell sounds still play.
+
 ## 1.1.0 — 2026-12-19
 
 - Explore Asterna in English or Russian. New players start in English.
