@@ -14,3 +14,7 @@ Next step for independent player review: play the published normal campaign and 
 ## Russian editorial update
 
 The user requested a full Russian copy pass while keeping the opening dialogue exact. Player-facing item/spell names, descriptions, objectives, notes, dialogues, HUD/help, quest stages and runtime feedback were edited; see russian-editorial.md for the display glossary and scope. The turn engine, maps, content IDs, balance and save schema are preserved. English localization is not part of this existing-game editorial request. All 40 engine/campaign tests and six browser regressions pass; desktop/mobile copy screens were inspected with no horizontal overflow. Updates publish through the existing shared workflow.
+
+## 1.1.0 · 2026-12-19
+
+The current entry is https://runes-and-ruines.procrastinate.games/. English is the default even on Russian devices. The globe switches languages without restarting. See milestones/02-localization.md, tech.md and QA.md. The original delivery notes above describe earlier releases.

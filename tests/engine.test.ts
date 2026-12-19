@@ -8,3 +8,16 @@ describe('deterministic action contract',()=>{
  it('haste never exceeds two actions per enemy update',()=>{const s=createGame();s.zones[0].enemies=[];s.player.statuses=[{id:'haste',remaining:3}];for(let i=0;i<6;i++)act(s,{type:'wait'});expect(s.cycles).toBe(3);expect(s.player.statuses).toEqual([])});
  it('identical actions reproduce all game state',()=>{const a=createGame(),b=createGame();for(let i=0;i<10;i++){act(a,{type:'wait'});act(b,{type:'wait'})}expect(a).toEqual(b)});
 });
+it('a phase change respects the pending rift marker',()=>{
+ const s=createGame();
+ s.zone=2;
+ const boss=s.zones[2].enemies.find(e=>e.kind==='boss')!;
+ s.zones[2].enemies=[boss];
+ Object.assign(s.player,{x:boss.x,y:boss.y+1});
+ Object.assign(boss,{hp:Math.floor(boss.maxHp/2),phase:1,alert:true,windup:1,tell:{x:boss.x,y:boss.y+2}});
+ const hp=s.player.hp;
+ act(s,{type:'wait'});
+ expect(boss.phase).toBe(2);
+ expect(boss.tell).toBeUndefined();
+ expect(s.player.hp).toBe(hp);
+});

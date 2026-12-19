@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 — 2026-12-19
+
+- Explore Asterna in English or Russian. New players start in English.
+- Use the globe to switch languages mid-adventure. Your choice is remembered separately from your saves.
+
 ## 1.0.3 — 2026-12-03
 
 - Account sync is now loaded from procrastinate.games when you play there, so it can be improved without updating the game.

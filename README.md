@@ -4,7 +4,9 @@
 
 Progress and settings start fresh at the new address. The previous address, https://pg-runes-and-ruines.register-c02.workers.dev/, still serves the same release and keeps the saves and settings made there. Save keys and formats and the Worker name are unchanged.
 
-An original Russian-language first-person, turn-based dungeon RPG. You are **Жорж Феанор Тихо**, an elven explorer with a rune compass and little patience for ruins that forget their own names. Explore Asterna, restore its seal, and defeat the Nameless Regent.
+A first-person, turn-based dungeon RPG. The game opens in English. Use the globe to switch between English and Russian at any time. Your language choice survives a new game and does not change your campaign saves.
+
+You are **Georges Feanor Tikho** (Жорж Феанор Тихо), an elven explorer with a rune compass and little patience for ruins that forget their own names. Explore Asterna, restore its seal, and defeat the Nameless Regent.
 
 ![Asterna: original game screenshot](docs/screenshots/gameplay.png)
 

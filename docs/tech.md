@@ -116,3 +116,7 @@ interface QuestFlags {
 The user-specified organization template overrides the generic GitHub Pages release suggestion above: the configured publisher is the unchanged shared GitHub Actions workflow. The exact repository and catalog slug is `runes-and-ruines`. Relative base './' still supports static subpath hosting. See platform-project-notes.md and README.md.
 
 Actual test stack: Vitest for the pure engine and authored campaign route validation; Playwright Chromium for browser regressions. Dev-only mutation hooks are compiled out of production. Runtime read-only inspection is retained. Static geometry and library decoration are batched with InstancedMesh; no postprocessing/shadows, DPR capped at 1.7 (1 in low mode). Synthesized audio is unlocked only by a user gesture.
+
+## Localization since 1.1.0
+
+Only an explicit choice writes `pg:runes-and-ruines:locale`. Unsupported values default to English. A storage exception leaves a session choice active. UI strings and build information live in src/ui. The content adapter in src/content/localized.ts overlays English names and prose on shared IDs, stats and maps. The engine retains the existing Russian v1 identity and event text. Render translated log lines and notes on demand, retaining unrecognized lines as escaped text. Maintain compatibility mappings for previously saved lines when editing messages. The language is independent of the save schema.
